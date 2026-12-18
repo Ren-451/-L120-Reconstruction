@@ -1,18 +1,18 @@
 ,,,,,,,,
 ,New Index No.,Language,,,,,,Notes
-,,English Gloss,Tagalog [tag],Bikolano [bik],Mamanwa [mmw],Cebuano [ceb],Reconstructed Proto-form,
+,,English Gloss,Tagalog [tgl],bclolano [bcl],Mamanwa [mmw],Cebuano [ceb],Reconstructed Proto-form,
 ,1,mother,ʔiˈnaʔ,ʔiˈna,inaʔ,ʔiˈna,*ʔiˈnaʔ,PAn *inaq / PPh *ina (Inherited PGCP)
 ,2,father,ʔaˈma,ʔaˈmaʔ,amà,ʔaˈma,*ʔaˈmaʔ,PAn *ama / PPh *qamaj (Inherited PGCP)
-,3,husband,ʔaˈsawa,,asawa,,*ʔaˈsawa,PPh *qasawaq (bik ʔaˈgum non-cognate; ceb ˈbana EMn-axis)
+,3,husband,ʔaˈsawa,,asawa,,*ʔaˈsawa,PPh *qasawaq (bcl ʔaˈgum non-cognate; ceb ˈbana EMn-axis)
 ,4,wife,ʔaˈsawa,,ʔasawa,ʔaˈsawa,*ʔaˈsawa,PPh *qasawaq (Inherited PGCP)
-,5,child; offspring,ʔaˈnak,,anakan,ʔaˈnak,*ʔaˈnak,PPh *qanak (mmw adds -an suffix; bik ʔˈakiʔ non-cognate)
-,6,younger sibling,,ŋuˈhud,maŋhod,maŋhud,*maŋhud,"PEM **maŋhud (bik lacks ma- prefix)
+,5,child; offspring,ʔaˈnak,,anakan,ʔaˈnak,*ʔaˈnak,PPh *qanak (mmw adds -an suffix; bcl ʔˈakiʔ non-cognate)
+,6,younger sibling,,ŋuˈhud,maŋhod,maŋhud,*maŋhud,"PEM **maŋhud (bcl lacks ma- prefix)
 
-Even though mmw maŋhod and ceb maŋhud look identical, it isn't a Cebuano loan as it traces back to PPh *ŋuhed (which also survives in bik ŋuhód), and Gallman reconstructs it across all branches of E. Min, including S. E. Min *maŋud"
-,7,firstborn,paˈŋanaj,,paŋanaj,paˈŋanaj,*paˈŋanaj,PSP/PPh *paŋánaj (bik tuˈʔa non-cognate)
+Even though mmw maŋhod and ceb maŋhud look identical, it isn't a Cebuano loan as it traces back to PPh *ŋuhed (which also survives in bcl ŋuhód), and Gallman reconstructs it across all branches of E. Min, including S. E. Min *maŋud"
+,7,firstborn,paˈŋanaj,,paŋanaj,paˈŋanaj,*paˈŋanaj,PSP/PPh *paŋánaj (bcl tuˈʔa non-cognate)
 ,8,twin/s,kamˈbal,kamˈbal,,,*kamˈbar,"PPh *kambar (Gallego 2015); 
 mmw/ceb kaluha is regional innovation"
-,9,orphan,ʔuˈlilaʔ,ˈʔilo,ilo,ˈʔilo,*ˈʔilu,"PPh *ilu (bik, mmw, ceb); tag ʔuˈlilaʔ < PPh *qulilaq"
+,9,orphan,ʔuˈlilaʔ,ˈʔilo,ilo,ˈʔilo,*ˈʔilu,"PPh *ilu (bcl, mmw, ceb); tgl ʔuˈlilaʔ < PPh *qulilaq"
 ,10,brother-in-law,baˈjaw,baˈjaw,amajaw,baˈjaw,*baˈjaw,PPh *bajaw (mmw amajaw has am- prefix)
 ,11,sister-in-law,ˈhipag,ˈhipag,ipag,hiˈpag,*ˈhipag,PAn *hipaR / *ipag (mmw drops initial *h-)
 ,12A,parents (Set A),maˈgulaŋ,magúraŋ,,,*maˈguraŋ,"Semantic shift from *ma-guRaŋ (""older""); cf. mmw magorang ""older sibling"""
@@ -26,7 +26,7 @@ mmw 'grandmother' bazi < *babaji (*j > z)"
 ,18,aunt (deriv.),ʔinaˈʔin,,"inaen, zazaʔ",ʔijaˈʔan,*ʔinaˈʔən,Generational derivation from *ʔiˈnaʔ; mmw zazaʔ = ceb ʔijaˈʔan (*j > z)
 ,19A,daughter-in-law (Set A),maˈnugaŋ,maˈnugaŋ,,,*maˈnugaŋ,PMP *tuRaŋ (*ma-nuRaŋ); demonstrates GCP *R > /g/ merger
 ,19B,daughter-in-law (Set B),,,binazi,binaˈlaji,*binalaji,"Semantic shift from PPh *balaqi via -in- infix; mmw *l > ∅, *j > z"
-,21,cousin-in-law,biˈlas,,,biˈlas,*biˈlas,PPh *bilás (tag and ceb)
-,22,unmarried woman,daˈlaga,daˈraga,,daˈlaga,*daˈraga,PMP *daRa / PEM **daraga (bik preserves *r; tag/ceb *r > l)
+,21,cousin-in-law,biˈlas,,,biˈlas,*biˈlas,PPh *bilás (tgl and ceb)
+,22,unmarried woman,daˈlaga,daˈraga,,daˈlaga,*daˈraga,PMP *daRa / PEM **daraga (bcl preserves *r; tgl/ceb *r > l)
 ,23,widow / widower,ˈbalo,bálo,balo,ˈbalu,*ˈbalu,PMP/PPh *balu (Inherited PGCP across all 4 languages)
 ,25A,married couple (Set A),magʔaˈsawa,,magʔasawa,,*magʔasawa,PPh *qasawa-en (mag- + *ʔaˈsawa)

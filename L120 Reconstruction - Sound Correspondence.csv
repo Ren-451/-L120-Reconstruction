@@ -1,13 +1,13 @@
-,tag,bik,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
+,tgl,bcl,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
 ,,,,,,,,,,
 ,vowels,,,,,,,,,
-,tag,bik,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
-,,ŋ,a,a,(#)(c)_(v)(c),6,1,*a,bik lacks ma- prefix,Morphological divergence (prefix loss) in bik
-,aˈ,aˈ,a,aˈ,(#)(c)_c,2,1,*a,accent/stress,"Stress marked in tag, bik, ceb; unmarked in mmw"
-,aˈ,á,a,aˈ,(#)(c)_c,14,1,*a,accent/stress,"Stress marked in tag, bik, ceb; unmarked in mmw"
-,aˈ,,a,aˈ,(#)(c)_c,"4, 5",2,*a,accent/stress,"Stress marked in tag, ceb; unmarked in mmw"
-,aˈ,,a,,(#)(c)_c,3,1,*a,accent/stress,Stress marked in tag; unmarked in mmw
-,,á,a,,(#)(c)_c,13,1,*a,accent/stress,Stress marked in bik; unmarked in mmw
+,tgl,bcl,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
+,,ŋ,a,a,(#)(c)_(v)(c),6,1,*a,bcl lacks ma- prefix,Morphological divergence (prefix loss) in bcl
+,aˈ,aˈ,a,aˈ,(#)(c)_c,2,1,*a,accent/stress,"Stress marked in tgl, bcl, ceb; unmarked in mmw"
+,aˈ,á,a,aˈ,(#)(c)_c,14,1,*a,accent/stress,"Stress marked in tgl, bcl, ceb; unmarked in mmw"
+,aˈ,,a,aˈ,(#)(c)_c,"4, 5",2,*a,accent/stress,"Stress marked in tgl, ceb; unmarked in mmw"
+,aˈ,,a,,(#)(c)_c,3,1,*a,accent/stress,Stress marked in tgl; unmarked in mmw
+,,á,a,,(#)(c)_c,13,1,*a,accent/stress,Stress marked in bcl; unmarked in mmw
 ,a,a,,a,c_#,22,1,*a,identical correspondence,
 ,a,,a,a,c_#,4,1,*a,identical correspondence,
 ,a,,a,,c_#,"3, 25A",2,*a,identical correspondence,
@@ -17,46 +17,46 @@
 ,a,a,,a,c_c,22,1,*a,identical correspondence,
 ,a,a,,,c_c,"8, 8, 12A, 12A, 19A, 19A",6,*a,identical correspondence,
 ,a,,a,,c_c,17,1,*a,identical correspondence,
-,a,á,a,a,c_c,23,1,*a,accent/stress,"Stress marked in bik; unmarked in tag, mmw, ceb"
+,a,á,a,a,c_c,23,1,*a,accent/stress,"Stress marked in bcl; unmarked in tgl, mmw, ceb"
 ,a,,a,a,c_c,"4, 5, 7, 7, 15, 16",6,*a,identical correspondence,
 ,a,,a,,c_c,"3, 25A",2,*a,identical correspondence,
 ,a,,,a,c_c,21,1,*a,identical correspondence,
-,aˈ,aˈ,a,aˈ,c_c,10,1,*a,accent/stress,"Stress marked in tag, bik, ceb; unmarked in mmw"
+,aˈ,aˈ,a,aˈ,c_c,10,1,*a,accent/stress,"Stress marked in tgl, bcl, ceb; unmarked in mmw"
 ,aˈ,aˈ,,aˈ,c_c,22,1,*a,identical correspondence,
-,aˈ,,a,,c_c,17,1,*a,accent/stress,Stress marked in tag; unmarked in mmw
-,aˈ,,a,aˈ,c_c,"15, 16",2,*a,accent/stress,"Stress marked in tag, ceb; unmarked in mmw"
+,aˈ,,a,,c_c,17,1,*a,accent/stress,Stress marked in tgl; unmarked in mmw
+,aˈ,,a,aˈ,c_c,"15, 16",2,*a,accent/stress,"Stress marked in tgl, ceb; unmarked in mmw"
 ,aˈ,,aˈ,aˈ,c_c,7,1,*a,identical correspondence,
-,aˈ,,a,,c_c,18,1,*a,accent/stress,Stress marked in tag; unmarked in mmw
+,aˈ,,a,,c_c,18,1,*a,accent/stress,Stress marked in tgl; unmarked in mmw
 ,,,a,aˈ,c_c,19B,1,*a,accent/stress,Stress marked in ceb; unmarked in mmw
 ,,,∅,a,c_c,19B,1,*a,*a > ∅ (mmw),Syncope/vowel loss in mmw (binazi)
 ,a,,a,,v_c,25A,1,*a,identical correspondence,
-,aˈ,,a,,v_v,25A,1,*a,accent/stress,Stress marked in tag; unmarked in mmw
+,aˈ,,a,,v_v,25A,1,*a,accent/stress,Stress marked in tgl; unmarked in mmw
 ,,,,,,,,,,
-,i,(i),,u,c_c,24,1,*ə,*ə > i (tag); *ə > i (bik); *ə > u (ceb),Fronting/Raising in tag; Fronting/Raising in bik; Backing/Rounding in ceb
-,i,,e,,c_c,17,1,*ə,*ə > i (tag); *ə > e (mmw),Fronting/Raising in tag; Retention of PEM *ə in mmw
-,i,,e,,c_c,18,1,*ə,*ə > i (tag); *ə > e (mmw),Fronting/Raising in bik; Retention of PEM *ə in mmw
+,i,(i),,u,c_c,24,1,*ə,*ə > i (tgl); *ə > i (bcl); *ə > u (ceb),Fronting/Raising in tgl; Fronting/Raising in bcl; Backing/Rounding in ceb
+,i,,e,,c_c,17,1,*ə,*ə > i (tgl); *ə > e (mmw),Fronting/Raising in tgl; Retention of PEM *ə in mmw
+,i,,e,,c_c,18,1,*ə,*ə > i (tgl); *ə > e (mmw),Fronting/Raising in bcl; Retention of PEM *ə in mmw
 ,,,,,,,,,,
-,i,i,i,iˈ,(#)(c)_c,11,1,*i,accent/stress,"Stress marked in ceb; unmarked in tag, bik, mmw"
-,iˈ,iˈ,i,iˈ,(#)_c,1,1,*i,accent/stress,"Stress marked in tag, bik, ceb; unmarked in mmw"
-,uˈ,i,i,i,(#)_c,9,1,*i,*i > u (tag < *qulilaq),Non-cognate root replacement in tag (*qulilaq)
+,i,i,i,iˈ,(#)(c)_c,11,1,*i,accent/stress,"Stress marked in ceb; unmarked in tgl, bcl, mmw"
+,iˈ,iˈ,i,iˈ,(#)_c,1,1,*i,accent/stress,"Stress marked in tgl, bcl, ceb; unmarked in mmw"
+,uˈ,i,i,i,(#)_c,9,1,*i,*i > u (tgl < *qulilaq),Non-cognate root replacement in tgl (*qulilaq)
 ,,,i,i,c_#,19B,1,*i,identical correspondence,
-,e,,i,i,c_(c),16,1,*i,*i > e (tag),Lowering in tag (babae)
+,e,,i,i,c_(c),16,1,*i,*i > e (tgl),Lowering in tgl (babae)
 ,i,,i,i,c_(c),15,1,*i,identical correspondence,
 ,iˈ,,,iˈ,c_c,21,1,*i,identical correspondence,
 ,i,,i,,c_c,18,1,*i,identical correspondence,
 ,,,i,i,c_c,19B,1,*i,identical correspondence,
 ,,,,,,,,,,
-,o,o,o,u,c_#,23,1,*u,"*u > o (tag, bik, mmw)","Lowering/orthographic 'o' in tag, bik, mmw"
-,i,o,o,o,c_(#),9,1,*u,"*u > o (bik, mmw, ceb)","Lowering/orthographic 'o' in bik, mmw, ceb"
+,o,o,o,u,c_#,23,1,*u,"*u > o (tgl, bcl, mmw)","Lowering/orthographic 'o' in tgl, bcl, mmw"
+,i,o,o,o,c_(#),9,1,*u,"*u > o (bcl, mmw, ceb)","Lowering/orthographic 'o' in bcl, mmw, ceb"
 ,u,u,,,c_c,19A,1,*u,identical correspondence,
-,u,uˈ,,,c_c,12A,1,*u,accent/stress,Stress marked in bik; unmarked in tag
+,u,uˈ,,,c_c,12A,1,*u,accent/stress,Stress marked in bcl; unmarked in tgl
 ,,u,o,u,c_c,6,1,*u,*u > o (mmw),Lowering/orthographic 'o' in mmw
 ,,,,,,,,,,
 ,Consonants,,,,,,,,,
-,tag,bik,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
+,tgl,bcl,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
 ,b,,b,b,#_v,16,1,*b,identical correspondence,
 ,b,,,b,#_v,21,1,*b,identical correspondence,
-,ˈb,b,b,ˈb,#_v,23,1,*b,accent/stress,"Stress marked in tag, ceb; unmarked in bik, mmw"
+,ˈb,b,b,ˈb,#_v,23,1,*b,accent/stress,"Stress marked in tgl, ceb; unmarked in bcl, mmw"
 ,,,b,b,#_v,19B,1,*b,identical correspondence,
 ,b,b,m,b,(#)(v)_v,10,1,*b,*b > m (mmw),Nasalization/prefixation (amayaw) in mmw
 ,b,b,,,c_v,8,1,*b,identical correspondence,
@@ -83,7 +83,7 @@
 ,l,,,l,v_v,21,1,*l,identical correspondence,
 ,,,∅,l,v_v,19B,1,*l,*l > ∅ (mmw),Intervocalic *l- deletion in mmw
 ,,,,,,,,,,
-,,∅,m,m,#_(v)(c),6,1,*m,*m > ∅ (bik),Prefix ma- loss in bik (ŋuhud)
+,,∅,m,m,#_(v)(c),6,1,*m,*m > ∅ (bcl),Prefix ma- loss in bcl (ŋuhud)
 ,m,m,,,#_v,"12A, 19A",2,*m,identical correspondence,
 ,m,,m,,#_v,25A,1,*m,identical correspondence,
 ,mˈ,mˈ,,,v_c,8,1,*m,identical correspondence,
@@ -98,7 +98,7 @@
 ,n,,n,,v_v,18,1,*n,identical correspondence,
 ,,,n,n,v_v,19B,1,*n,identical correspondence,
 ,,,,,,,,,,
-,,uˈ,ŋ,ŋ,(c)(v)_c,6,1,*ŋ,bik lacks ma- prefix (uˈ aligns in slot),Morphological divergence in bik
+,,uˈ,ŋ,ŋ,(c)(v)_c,6,1,*ŋ,bcl lacks ma- prefix (uˈ aligns in slot),Morphological divergence in bcl
 ,ŋ,ŋ,,,v_#,"12A, 19A",2,*ŋ,identical correspondence,
 ,ŋ,,ŋ,ŋ,v_v,7,1,*ŋ,identical correspondence,
 ,,,,,,,,,,
@@ -106,9 +106,9 @@
 ,p,p,p,p,v_v,"11, 14",2,*p,identical correspondence,
 ,,p,p,,v_v,13,1,*p,identical correspondence,
 ,,,,,,,,,,
-,l,l,,,v_#,8,1,*r,"*r > l (tag, bik)",Lateralization (*r > l) in tag & bik
-,l,r,,l,v_v,22,1,*r,"*r > l (tag, ceb); *r > r (bik)",Lateralization (*r > l) in tag & ceb; Retention in bik
-,l,r,,,v_v,12A,1,*r,"*r > l (tag, ceb); *r > r (bik)",Lateralization (*r > l) in tag & ceb; Retention in bik
+,l,l,,,v_#,8,1,*r,"*r > l (tgl, bcl)",Lateralization (*r > l) in tgl & bcl
+,l,r,,l,v_v,22,1,*r,"*r > l (tgl, ceb); *r > r (bcl)",Lateralization (*r > l) in tgl & ceb; Retention in bcl
+,l,r,,,v_v,12A,1,*r,"*r > l (tgl, ceb); *r > r (bcl)",Lateralization (*r > l) in tgl & ceb; Retention in bcl
 ,,,,,,,,,,
 ,g,g,,,v_v,19A,1,*R,*R > g (GCP merger),Velarization/Merger (*R > g) in GCP
 ,,,,,,,,,,
@@ -123,7 +123,7 @@
 ,,,,,,,,,,
 ,j,,j,j,v_#,7,1,*j,identical correspondence,
 ,j,j,j,j,v_v,10,1,*j,identical correspondence,
-,ʔ,,z,j,v_v,16,1,*j,*j > z (mmw); *j > ʔ (tag),Assibilation/Fortition (*y > z / V_V) in mmw; Glottalization/Replacement in tag
+,ʔ,,z,j,v_v,16,1,*j,*j > z (mmw); *j > ʔ (tgl),Assibilation/Fortition (*y > z / V_V) in mmw; Glottalization/Replacement in tgl
 ,,,z,j,v_v,"19B, 25B",2,*j,*j > z (mmw),Assibilation/Fortition (*y > z / V_V) in mmw
 ,,,,,,,,,,
 ,ʔ,ʔ,∅,ʔ,#_v,"1, 2, 14",3,*ʔ,*ʔ > ∅ (mmw),Initial glottal stop unmarked in mmw orthography
@@ -133,13 +133,13 @@
 ,,ʔ,∅,,#_v,13,2,*ʔ,*ʔ > ∅ (mmw),Initial glottal stop unmarked in mmw orthography
 ,ʔ,,∅,,#_v,18,2,*ʔ,*ʔ > ∅ (mmw),Initial glottal stop unmarked in mmw orthography
 ,ʔ,,ʔ,,c_v,25A,1,*ʔ,identical correspondence,
-,∅,ʔ,ʔ,ʔ,v_#,1,1,*ʔ,*ʔ > ∅ (tag),Final glottal stop loss/unmarked in tag
-,∅,ʔ,∅,∅,v_#,2,1,*ʔ,"*(ʔ) > ʔ (bik); ∅ (tag, mmw, ceb)",Final glottal stop retention in bik
+,∅,ʔ,ʔ,ʔ,v_#,1,1,*ʔ,*ʔ > ∅ (tgl),Final glottal stop loss/unmarked in tgl
+,∅,ʔ,∅,∅,v_#,2,1,*ʔ,"*(ʔ) > ʔ (bcl); ∅ (tgl, mmw, ceb)",Final glottal stop retention in bcl
 ,ʔ,,ʔ,,v_v,17,1,*ʔ,identical correspondence,
 ,ʔ,,∅,,v_v,18,1,*ʔ,*ʔ > ∅ (mmw),Intervocalic glottal stop loss in mmw
 ,,,,,,,,,,
 ,Unreconstructed / Regional Affix Segments,,,,,,,,,
-,tag,bik,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
+,tgl,bcl,mmw,ceb,env't,data no.,frequency,reconstrution,note/analysis,type of change
 ,∅,∅,a,∅,#_c,10,1,,unreconstructed / regional or affix,Regional innovation or morphological affix
 ,p,(p),,p,#_v,24,1,,unreconstructed / regional or affix,Regional innovation or morphological affix
 ,,,g,g,#_v,12B,1,,unreconstructed / regional or affix,Regional innovation or morphological affix
